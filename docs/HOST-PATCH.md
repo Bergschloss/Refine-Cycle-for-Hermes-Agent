@@ -12,6 +12,8 @@ This cannot be solved plugin-side. The invocation lives in the agent object that
 
 ## Shape
 
+`assets/invocation-route-v2026.12.23.patch`: `invocation-route-v2026.12.22.patch` rebased onto Hermes main 023e2eb54b by a 3-way apply; identical added and removed lines, one line of context.
+
 `assets/invocation-route-v2026.12.22.patch`: rebased onto Hermes main e5dda39772 by Antigravity (gemini-helium-medium), which changed the patch's logic, not only its anchoring.
 
 `assets/invocation-route-v2026.12.12.patch`: rebased onto Hermes main 343ec41389 by Antigravity (gemini-4-hydrogen-xhigh), which changed the patch's logic, not only its anchoring.
@@ -123,7 +125,7 @@ python install.py --patch-only
 4. Regenerate the patch, name it `invocation-route-v<version>.patch`, and add it to `assets/`. The installer picks by applicability, not by version number, so old patches stay and keep working for old hosts.
 5. Verify: `python install.py --status` should report all 8 targets carrying markers.
 
-Bundled patches so far: `v0.21.0`, `v2026.8.16`, `v2026.8.31`, `v2026.9.10`, `v2026.9.14`, `v2026.9.16`, `v2026.9.23`, `v2026.10.9`, `v2026.10.10`, `v2026.10.15`, `v2026.10.17`, `v2026.10.18`, `v2026.10.22`, `v2026.11.6`, `v2026.11.8`, `v2026.11.12`, `v2026.11.24`, `v2026.11.29`, `v2026.11.29.1`, `v2026.12.8`, `v2026.12.12`, `v2026.12.22`.
+Bundled patches so far: `v0.21.0`, `v2026.8.16`, `v2026.8.31`, `v2026.9.10`, `v2026.9.14`, `v2026.9.16`, `v2026.9.23`, `v2026.10.9`, `v2026.10.10`, `v2026.10.15`, `v2026.10.17`, `v2026.10.18`, `v2026.10.22`, `v2026.11.6`, `v2026.11.8`, `v2026.11.12`, `v2026.11.24`, `v2026.11.29`, `v2026.11.29.1`, `v2026.12.8`, `v2026.12.12`, `v2026.12.22`, `v2026.12.23`.
 
 ### A merge without conflicts is not a working patch
 
